@@ -139,3 +139,15 @@ jar --create --file ParikshaPro.jar --main-class com.exam.Main -C bin .
 # Run the JAR:
 java -jar ParikshaPro.jar
 ```
+
+## Screenshots
+
+### Login & Registration Page
+![Login Page](screenshots/login-page.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
