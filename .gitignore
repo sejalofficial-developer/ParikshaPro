@@ -1,0 +1,22 @@
+# Compiled Java classes & JARs
+bin/
+out/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Runtime serialized data (auto-seeded on first run)
+data/*.ser
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
+hs_err_pid*.log
